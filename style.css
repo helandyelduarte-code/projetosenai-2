@@ -1,0 +1,135 @@
+*{
+    margin: 0;
+    padding: 0;
+    }
+    
+    body{
+        background-color: #ffffff;
+    }
+    
+    li a{
+    
+        text-decoration: none;
+        color: black;
+        font-size: 20px;
+        padding: 20px;
+      
+      }
+      
+      ul{
+        
+        display: flex;
+        justify-content: row;
+        align-items: center;
+    
+      }
+      
+      li{
+        list-style: none;
+      }
+      
+      nav{
+      
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-around;
+        background-color: #ffffff;
+    
+      }
+      
+      .logo{
+        height: 30px;
+        width: 100px;
+      }
+    
+      .estrutura-das-caixas{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%; 
+        margin: 20px ;  
+        gap: 10px;
+       
+      }
+    
+      .texto-sen{ 
+        font-size: 14px;
+        border: 1px solid black;
+        border-radius: 30px; 
+        padding: 5px 10px;
+        
+      }
+    
+    .carga-hr{
+      display: flex;
+      flex-direction: row;
+    }
+    .horas{
+    font-weight: bold;
+    }
+    
+      .card{
+    
+        color: black;
+        border: solid;
+        width: 270px;
+        height: 320px;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        margin: 10px; 
+        justify-content: start;
+        text-align:left;
+        padding: 10px;
+      }
+    
+      .titulo5{
+        font-size: 12px;
+        margin-bottom: 0;;
+        padding: 5px;
+      }
+      
+      .frase{
+        
+        margin-top: 5px; 
+        font-size: 15px;
+        padding-top: 0;
+      }
+    
+      .saibamais{
+        background-color: white; 
+        color: #FF4500; 
+        border: 2px solid#FF4500; 
+        border-radius: 1000px; 
+        display: block; 
+        width: 90%; 
+        padding: 10px;
+        margin: 10px auto;
+        text-align: center;
+        cursor: pointer;
+        font-weight: bold;
+      }
+    
+      .inscrevase{
+        background-color: #FF4500; 
+        color: white; 
+        border: 1px solid #FF4500; 
+        display: block;
+        width: 90%; 
+        padding: 10px;
+        margin: 5px auto; 
+        text-align: center;
+        border-radius: 999px; 
+        cursor: pointer;
+        font-weight: bold;
+      }
+    
+      .card-universal{
+        display: flex;
+        align-items: center;
+        flex-direction:row;
+        gap: 10px;
+        margin: 10px;
+        padding-left: 170px;
+      }
